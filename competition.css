@@ -1,0 +1,75 @@
+/* Estilos exclusivos de la página del Certamen de Poesía */
+:root { --competition-navy:#173559; --competition-blue:#285483; --competition-gold:#c6a45a; --competition-paper:#f4f7fb; }
+.competition-header { padding:22px 0; }
+.competition-brand { color:#fff; text-decoration:none; }
+.competition-brand h1 { font-family:"Playfair Display",serif; font-size:clamp(1.3rem,3vw,1.9rem); }
+.competition-brand p { margin-top:5px; }
+.back-home { color:#fff; text-decoration:none; border:1px solid rgba(255,255,255,.4); padding:10px 16px; border-radius:999px; font-size:.9rem; white-space:nowrap; }
+.back-home:hover { background:rgba(255,255,255,.12); }
+.competition-main { padding:42px 0 76px; }
+.competition-container { width:min(980px,92%); margin:auto; }
+.competition-hero { position:relative; overflow:hidden; isolation:isolate; padding:clamp(34px,6vw,64px); border-radius:26px; color:#fff; background:linear-gradient(120deg,var(--competition-navy),var(--competition-blue)); box-shadow:0 20px 50px rgba(23,53,89,.13); }
+.competition-hero:after { content:""; position:absolute; z-index:-1; width:330px; height:330px; border:1px solid rgba(230,203,141,.25); border-radius:50%; right:-125px; top:-145px; box-shadow:0 0 0 22px rgba(230,203,141,.035),0 0 0 48px rgba(230,203,141,.025); }
+.eyebrow { color:#e6cb8d; font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin-bottom:18px; }
+.competition-hero h2 { font:700 clamp(2.4rem,6vw,4.25rem)/1.08 "Playfair Display",serif; margin:0 0 18px; }
+.competition-hero h2 span { color:#e6cb8d; }
+.anniversary { font-size:clamp(1rem,2.2vw,1.2rem); font-weight:600; margin-bottom:12px; }
+.intro { max-width:700px; color:rgba(255,255,255,.86); margin-bottom:27px; }
+.hero-decoration { position:absolute; right:55px; bottom:-90px; color:rgba(255,255,255,.07); font:700 22rem/1 "Playfair Display",serif; pointer-events:none; }
+.cta-button { display:inline-flex; align-items:center; gap:14px; position:relative; padding:14px 21px; border-radius:12px; background:white; color:var(--competition-navy); text-decoration:none; font-weight:700; transition:transform .2s,box-shadow .2s; }
+.cta-button:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(0,0,0,.18); }
+.deadline-card { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:22px 0 48px; padding:23px 28px; background:white; border:1px solid #e7edf5; border-radius:17px; box-shadow:0 12px 34px rgba(23,53,89,.06); }
+.deadline-card>div { display:flex; flex-direction:column; gap:4px; }
+.deadline-card>div+div { border-left:1px solid #e7edf5; padding-left:25px; }
+.detail-label { color:#737d8b; font-size:.83rem; }
+.deadline-card strong { color:var(--competition-navy); font:700 1.23rem "Playfair Display",serif; }
+.information-section { padding:0 12px 32px; margin-bottom:30px; border-bottom:1px solid #e3eaf2; }
+.section-title { display:flex; align-items:baseline; gap:15px; margin-bottom:15px; }
+.section-title>span { color:#a98743; font-size:.82rem; font-weight:700; letter-spacing:.12em; }
+.section-title h3 { color:var(--competition-navy); font:700 1.65rem "Playfair Display",serif; }
+.information-section>p { color:#4b5563; }
+.information-section ul { padding-left:23px; color:#4b5563; }
+.information-section li { padding:5px 0 5px 4px; }
+.email-address { display:inline-block; margin:10px 0 3px; color:var(--competition-navy); font-weight:700; font-size:1.1rem; text-underline-offset:4px; }
+.email-note { font-size:.92rem; }
+.submission-cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; }
+.submission-card { padding:22px; border:1px solid #e2e9f1; border-radius:16px; background:#fff; }
+.card-number { color:#a98743; font-weight:700; font-size:.8rem; letter-spacing:.12em; }
+.submission-card h4 { margin:7px 0 9px; color:var(--competition-navy); font:700 1.35rem "Playfair Display",serif; }
+.submission-card p { color:#586474; font-size:.93rem; }
+.download-form { display:inline-flex; align-items:center; gap:9px; margin-top:14px; padding:11px 14px; border-radius:10px; background:var(--competition-navy); color:white; text-decoration:none; font-size:.9rem; font-weight:700; }
+.download-form:hover { background:var(--competition-blue); }
+.anonymous-note,.calendar-note { margin-top:15px; font-size:.94rem; }
+.prizes { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:20px 0 17px; }
+.prize { display:flex; flex-direction:column; gap:7px; padding:21px 18px; background:white; border:1px solid #e7edf5; border-radius:16px; }
+.prize:first-child { border-color:var(--competition-gold); background:#fffdf8; }
+.prize>span { color:#806d48; font-weight:700; font-size:.88rem; }
+.prize strong { color:var(--competition-navy); font:700 2rem "Playfair Display",serif; }
+.prize p { color:#687384; font-size:.88rem; }
+.honourable-mentions { margin:14px 0; }
+.dates { display:grid; gap:18px; margin:21px 0 0 8px; padding-left:24px; border-left:2px solid #d9c28d; }
+.dates>div { display:flex; flex-direction:column; gap:3px; position:relative; }
+.dates>div:before { content:""; position:absolute; left:-30px; top:7px; width:10px; height:10px; border-radius:50%; background:#b18b3d; box-shadow:0 0 0 4px var(--competition-paper); }
+.dates span { color:#806d48; font-size:.87rem; font-weight:700; }
+.dates strong { color:var(--competition-navy); font-weight:600; }
+.contact-section a { color:var(--competition-navy); }
+.social-links { margin-top:4px; }
+.closing { padding:32px 22px; border-radius:20px; background:#eaf0f7; text-align:center; }
+.closing p { margin-bottom:18px; color:var(--competition-navy); font:600 1.15rem "Playfair Display",serif; }
+.closing .cta-button { background:var(--competition-navy); color:white; }
+.competition-footer { padding:24px 0; }
+.competition-footer p { font-size:.9rem; }
+@media(max-width:760px) {
+ .competition-header .header-content { flex-direction:column; text-align:center; }
+ .competition-brand { flex-direction:column; }
+ .competition-brand h1 { font-size:1.5rem; }
+ .competition-main { padding-top:24px; }
+ .competition-hero { padding:34px 25px; }
+ .hero-decoration { right:0; bottom:-100px; font-size:16rem; }
+ .prizes,.submission-cards { grid-template-columns:1fr; }
+ .section-title h3 { font-size:1.45rem; }
+}
+@media(max-width:480px) {
+ .deadline-card { grid-template-columns:1fr; padding:20px; }
+ .deadline-card>div+div { border-left:0; border-top:1px solid #e7edf5; padding:13px 0 0; }
+}
